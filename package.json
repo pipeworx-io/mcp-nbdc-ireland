@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-nbdc-ireland",
+  "version": "0.1.0",
+  "description": "Biodiversity Ireland (National Biodiversity Data Centre, NBDC): how many records and 10 km squares a species has in a given Irish biodiversity dataset, and a name-or-key lookup of the species in a dataset.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-nbdc-ireland": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "nbdc-ireland"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-nbdc-ireland.git"
+  },
+  "mcpName": "io.github.pipeworx-io/nbdc-ireland",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "nbdc-ireland",
+    "gatewaySlug": "nbdc-ireland",
+    "sourceHash": "v1-7aa2a84b8d4ff0e688e4d9d907019edaeed8944d07a69c925a22aa05fd40699d",
+    "sourceCommit": "9823044036db17b99f6a3111b1a6f1ff3e698e78"
+  }
+}
